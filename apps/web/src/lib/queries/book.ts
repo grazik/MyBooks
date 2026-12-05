@@ -1,6 +1,6 @@
 import { graphql } from '#graphql';
 
-graphql(`
+export const booksQuery = graphql(`
   query Books {
     books {
       title
