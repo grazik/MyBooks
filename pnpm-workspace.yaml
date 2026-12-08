@@ -12,5 +12,8 @@ catalog:
 allowBuilds:
   '@apollo/protobufjs': false
   '@prisma/engines': true
+  cpu-features: false
   esbuild: true
   prisma: true
+  protobufjs: false
+  ssh2: false
