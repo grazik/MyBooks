@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run --project unit --passWithNoTests",
     "test:watch": "vitest --project unit",
-    "test:e2e": "vitest run --project e2e --passWithNoTests"
+    "test:e2e": "vitest run --project e2e"
   },
   "dependencies": {
     "@apollo/server": "^5.5.1",
