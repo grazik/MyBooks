@@ -6,6 +6,11 @@
     "typecheck": { "dependsOn": ["codegen", "^codegen", "^build"] },
     "lint": { "dependsOn": ["codegen", "^codegen", "^build"] },
     "dev": { "dependsOn": ["codegen", "^codegen", "^build"], "cache": false, "persistent": true },
-    "schema": { "dependsOn": ["build"], "cache": false }
+    "schema": { "dependsOn": ["build"], "cache": false },
+    "test:e2e": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "passThroughEnv": ["TESTCONTAINERS_*", "DEBUG"]
+    }
   }
 }
