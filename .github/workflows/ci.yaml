@@ -48,7 +48,7 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm turbo test:e2e
+      - run: pnpm turbo test:e2e --log-order=stream
         env:
           DEBUG: testcontainers
   ci-ok:
